@@ -1,0 +1,30 @@
+# Add your publications here. Each entry will be automatically rendered on the Academic CV page.
+# Copy the template below for each new publication.
+#
+# Fields:
+#   title:    (required) Paper title
+#   authors:  (required) Author list as a single string
+#   venue:    (required) Journal or conference name
+#   year:     (required) Publication year
+#   doi:      (optional) DOI URL
+#   pdf:      (optional) Direct PDF link
+#   code:     (optional) Code repository link
+#   abstract: (optional) Short abstract or summary
+#   type:     (optional) e.g. journal, conference, preprint, thesis
+
+- title: "Example: A Placeholder Publication Title"
+  authors: "A. Author, B. Coauthor, C. Colleague"
+  venue: "Journal of Example Studies"
+  year: 2024
+  doi: "https://doi.org/10.1234/example"
+  # pdf: ""
+  # code: ""
+  # abstract: ""
+  type: journal
+
+# - title: "Your Next Publication"
+#   authors: "Your Name, Co-Author"
+#   venue: "Conference Name"
+#   year: 2024
+#   doi: ""
+#   type: conference
